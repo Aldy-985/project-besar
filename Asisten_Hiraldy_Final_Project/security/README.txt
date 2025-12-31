@@ -1,0 +1,1 @@
+Catatan keamanan & API key OpenAI

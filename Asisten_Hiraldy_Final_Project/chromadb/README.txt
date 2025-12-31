@@ -1,0 +1,1 @@
+Folder ChromaDB untuk penyimpanan embedding dokumen.

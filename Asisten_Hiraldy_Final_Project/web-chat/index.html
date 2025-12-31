@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <title>Asisten Hiraldy</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="chat-container">
+    <div class="chat-header">
+      🤖 Asisten Hiraldy
+      <button id="clearBtn">Clear</button>
+    </div>
+
+    <div class="chat-messages" id="chatMessages">
+      <div class="message ai">
+        Halo 👋 Saya Asisten Hiraldy. Silakan bertanya.
+        <span class="time">system</span>
+      </div>
+    </div>
+
+    <div class="chat-input">
+      <input type="text" id="userInput" placeholder="Ketik pertanyaan..." />
+      <button onclick="sendMessage()">Kirim</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
